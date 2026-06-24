@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          container: {
+            center: true,
+            padding: "16px"
+          },
+          colors: {
+            clifford: '#da373d',
+            darkGreen: '#2E4A3E',
+            black: '#000000',
+            gold: '#C5A572',
+            cream: '#F3EDE2'
+          },
+          fontFamily: {
+            mea: ['"Mea Culpa"', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+    <title>Document</title>
+</head>
+<body class="bg-darkGreen ">
+    
+            <form class=" w-[500px] p-10 bg-cream flex flex-col gap-5 mx-auto mt-56">
+                 <h1 class="text-4xl text-darkGeen font-serif ">Sign up </h1>
+<input id="first" type="text" placeholder="Enter your FirstName " class="p-2 rounded-md">
+<input id="last" type="text" placeholder="Enter your LastName" class="p-2 rounded-md">
+<input id="mail" type="email" placeholder="Enter your Email" class="p-2 rounded-md"> 
+<div class="flex justify-center gap-20">
+    
+<button class="bg-gold px-5 py-1 rounded-lg w-40">Send</button>
+
+   
+<a href="./index.html"></a>
+<button class="bg-darkGreen text-cream px-5 py-1 rounded-lg  w-40 submit">Cansel</button>
+ </a>
+</div>
+            </form>
+
+        
+    <script src="./app.js"></script>
+</body>
+</html>
